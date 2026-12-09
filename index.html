@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Registration System</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <main class="container" id="app">
+
+    <!-- Header Section -->
+    <header id="header" class="header">
+        <h1 id="page-title">University Registration System</h1>
+        <p class="subtitle"> Student Academic Information Portal</p>
+    </header>
+
+    <!-- Student Selection Section -->
+    <section id="student" class="student-container">
+        <label for="select-student">Select Student:</label>
+        <select id="select-student" class="student-select">
+            <option value="s001">Alice -- s001</option>
+            <option value="s002">Bob -- s002</option>
+            <option value="s003">Charlie -- s003</option>
+            <option value="s004">Diana -- s004</option>
+        </select>
+
+    <button id="show-student-information" class="button">Show Student Information</button>    
+
+    <!-- Student Information Section -->
+    <section id="student-information" class="student-information" hidden>
+        <h2>Student Information</h2>
+        <ul id="student-grades"></ul>
+        <p id="student-average">Average: </p>
+        <p id="student-gpa">GPA: </p>
+        <p id = "student-failed-courses">Failed courses:</p>
+    </section>
+    </section>
+
+    <!-- Eligibility Status Section -->
+    <section id="eligibility" class="eligibility-container">
+        <h2>Course Eligibility</h2>
+
+        <label for="select-course">Select Course:</label>
+        <select id="select-course" class="course-select">
+            <option value="CS101">CS101 - Introduction to Programming</option>
+            <option value="CS102">CS102 - Data Structures</option>
+            <option value="CS201">CS201 - Computer Organization</option>
+            <option value="CS202">CS202 - Programming Languages</option>
+            <option value="CS301">CS301 - Operating Systems</option>
+            <option value="CS302">CS302 - Artificial Intelligence</option>
+            <option value="CS303">CS303 - Machine Learning</option>
+            <option value="MATH101">MATH101 - College Mathematics</option>
+            <option value="MATH201">MATH201 - Linear Algebra</option>
+            <option value="WEB101">WEB101 - Web Development</option>
+        </select>
+
+        <button id="check-eligibility" class="button">Check Eligibility</button>
+        <p id="eligibility-result" class="eligibility-result"></p>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="footer" class="footer">
+        <p>Programming Languages and Paradigms - Final Project</p>
+        <p>Name: Ilya Nawaz</p>
+    </footer>
+
+    </main>
+</body>
+</html>
