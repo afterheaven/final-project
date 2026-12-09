@@ -1,0 +1,26 @@
+Part 3 – BNF, Regular Expressions and Syntax Analysis
+
+Task 3.1 – Defining the Grammar using BNF
+
+<program>       -> <statement> | <statement> <program>
+
+<statement>     -> <show-command> ; | <check-command> ;
+
+<show-command>  -> "SHOW" "COURSES" | "SHOW "COURSES" "WHERE" <condition>
+                | "SHOW" "STUDENTS" | "SHOW "GRADES" <student-id>
+                | "SHOW" "GPA" <student-id> | "SHOW" "ELIGIBLE" <student-id>
+                | "SHOW "PREREQUISITES" <course-id>
+
+<check-command> -> "CHECK" <student-id> <course-id>
+
+<condition>     -> "CREDITS" <operator> <number>
+
+<operator>      -> "=" | "=>" | "=<" | "<" | ">"
+
+<student-id>    -> STUDENT_ID
+
+<course-id>     -> COURSE_ID
+
+<number>        -> NUMBER
+
+Task 3.3 - Regular expressions
